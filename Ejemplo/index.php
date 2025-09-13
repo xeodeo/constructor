@@ -1,9 +1,8 @@
 <h1>Bienvenido a mi Web</h1>
 
 <?php
-require_once 'controllers/UsuarioController.php';
+require_once 'autoload.php';
 
-require_once 'controllers/ProductoController.php';
 
 $controlador = new UsuarioController;
 
